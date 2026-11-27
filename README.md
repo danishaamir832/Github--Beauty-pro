@@ -1,12 +1,12 @@
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Poppins&size=28&duration=3500&pause=1000&color=00FF99&center=true&vCenter=true&width=650&lines=Java+Full+Stack+Developer;Spring+Boot+Developer;Angular+Developer;Backend+Enthusiast;Always+Learning+New+Technologies"/>
+  <img src="https://readme-typing-svg.herokuapp.com?font=Poppins&size=38&duration=3500&pause=1000&color=00FF99&center=true&vCenter=true&width=850&lines=Java+Full+Stack+Developer;Spring+Boot+Developer;Angular+Developer;Backend+Enthusiast;Always+Learning+New+Technologies"/>
 </p>
 
 
 
 
 
-<img width="1536" height="1024" alt="image" src="https://github.com/user-attachments/assets/be46f2f7-62e2-4742-9368-07b9c1247fbf" />
+<img width="1336" height="824" alt="image" src="https://github.com/user-attachments/assets/be46f2f7-62e2-4742-9368-07b9c1247fbf" />
 
 
 👋 Hey, I'm Danish!
