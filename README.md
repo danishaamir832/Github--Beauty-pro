@@ -6,18 +6,6 @@
  
 
 <p align="center">
-<img src="https://komarev.com/ghpvc/?username=danishaamir639&label=PROFILE+VIEWS&color=blueviolet&style=for-the-badge" />
-</p>
-
-🚀 About Me
-👨‍💻 Hi, I'm Danish
-🌱 Passionate about technology and software development.
-💡 Love creating creative and useful projects.
-🎯 Always learning and improving my coding skills.
-🤝 Open to collaboration and exciting opportunities.
-🛠️ Tech Stack & Skills
-
-<p align="center">
 <img src="https://skillicons.dev/icons?i=html,css,js,react,nodejs,python,java,git,github,vscode,mongodb,mysql&perline=6" />
 </p>
 ☕ Java Full Stack Development
