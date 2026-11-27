@@ -6,7 +6,7 @@
 
 
 
-<img width="1336" height="824" alt="image" src="https://github.com/user-attachments/assets/be46f2f7-62e2-4742-9368-07b9c1247fbf" />
+<img width="1000" height="500" alt="image" src="https://github.com/user-attachments/assets/be46f2f7-62e2-4742-9368-07b9c1247fbf" />
 
 
 👋 Hey, I'm Danish!
