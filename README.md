@@ -1,3 +1,4 @@
+<img width="1536" height="1024" alt="image" src="https://github.com/user-attachments/assets/be46f2f7-62e2-4742-9368-07b9c1247fbf" />
 
 
 👋 Hey, I'm Danish!
